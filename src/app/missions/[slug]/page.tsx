@@ -107,7 +107,7 @@ export default async function MissionDetailPage({ params }: MissionPageProps) {
       </section>
 
       <section className="section">
-        <h2 className="section-title">Mission pathway</h2>
+        <h2 className="section-heading">Mission pathway</h2>
         <div className="mission-grid mt-6">
           {mission.milestones.map((milestone) => (
             <article key={milestone.label} className="content-card glass">
